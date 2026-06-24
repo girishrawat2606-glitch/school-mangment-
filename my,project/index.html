@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduManage | Premium School Management</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<script src="script.js"></script>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <i class="ph-fill ph-graduation-cap"></i>
+                    <span>EduManage</span>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <ul id="nav-menu">
+                    <li class="active"><a href="#"><i class="ph ph-squares-four"></i> Dashboard</a></li>
+                    <li><a href="#"><i class="ph ph-users"></i> Students</a></li>
+                    <li><a href="#"><i class="ph ph-chalkboard-teacher"></i> Teachers</a></li>
+                    <li><a href="#"><i class="ph ph-books"></i> Classes & Subjects</a></li>
+                    <li><a href="#"><i class="ph ph-calendar-blank"></i> Attendance</a></li>
+                    <li><a href="#"><i class="ph ph-currency-circle-dollar"></i> Finance</a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="#" class="settings-link"><i class="ph ph-gear"></i> Settings</a>
+                <div class="user-profile">
+                    <img src="https://ui-avatars.com/api/?name=Admin+User&background=4318FF&color=fff" alt="Admin Profile" class="avatar">
+                    <div class="user-info">
+                        <h4>Admin User</h4>
+                        <p>Super Admin</p>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Topbar -->
+            <header class="topbar">
+                <div class="search-bar">
+                    <i class="ph ph-magnifying-glass"></i>
+                    <input type="text" placeholder="Search students, teachers, or classes...">
+                </div>
+                <div class="topbar-actions">
+                    <button class="icon-btn" id="theme-toggle">
+                        <i class="ph ph-moon"></i>
+                    </button>
+                    <button class="icon-btn notification-btn">
+                        <i class="ph ph-bell"></i>
+                        <span class="badge">3</span>
+                    </button>
+                    <button class="btn-primary">
+                        <i class="ph ph-plus"></i> New Admission
+                    </button>
+                </div>
+            </header>
+
+            <!-- Dashboard Content -->
+            <div class="dashboard-wrapper">
+                <div class="page-header">
+                    <div>
+                        <h1>Overview Dashboard</h1>
+                        <p>Welcome back, here's what's happening today.</p>
+                    </div>
+                    <div class="date-picker">
+                        <i class="ph ph-calendar"></i>
+                        <span>Today, 25 Jun 2026</span>
+                    </div>
+                </div>
+
+                <!-- Stats Cards -->
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon purple">
+                            <i class="ph-fill ph-users-three"></i>
+                        </div>
+                        <div class="stat-details">
+                            <p>Total Students</p>
+                            <h3>1,245</h3>
+                            <span class="trend positive"><i class="ph ph-trend-up"></i> +12% this month</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon blue">
+                            <i class="ph-fill ph-chalkboard-teacher"></i>
+                        </div>
+                        <div class="stat-details">
+                            <p>Total Teachers</p>
+                            <h3>86</h3>
+                            <span class="trend neutral"><i class="ph ph-minus"></i> No change</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon orange">
+                            <i class="ph-fill ph-calendar-check"></i>
+                        </div>
+                        <div class="stat-details">
+                            <p>Attendance Rate</p>
+                            <h3>94.5%</h3>
+                            <span class="trend positive"><i class="ph ph-trend-up"></i> +2.1% this week</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon green">
+                            <i class="ph-fill ph-wallet"></i>
+                        </div>
+                        <div class="stat-details">
+                            <p>Revenue</p>
+                            <h3>$54,200</h3>
+                            <span class="trend positive"><i class="ph ph-trend-up"></i> +8% this month</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Layout Bottom -->
+                <div class="content-grid">
+                    <!-- Recent Admissions Table -->
+                    <div class="card table-card">
+                        <div class="card-header">
+                            <h2>Recent Admissions</h2>
+                            <a href="#" class="view-all">View All</a>
+                        </div>
+                        <div class="table-responsive">
+                            <table id="admissions-table">
+                                <thead>
+                                    <tr>
+                                        <th>Student Name</th>
+                                        <th>ID</th>
+                                        <th>Class</th>
+                                        <th>Date</th>
+                                        <th>Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <!-- Populated by JS -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Upcoming Events -->
+                    <div class="card events-card">
+                        <div class="card-header">
+                            <h2>Upcoming Events</h2>
+                        </div>
+                        <div class="events-list">
+                            <div class="event-item">
+                                <div class="event-date">
+                                    <span class="day">28</span>
+                                    <span class="month">Jun</span>
+                                </div>
+                                <div class="event-info">
+                                    <h4>Science Fair 2026</h4>
+                                    <p>Main Auditorium • 10:00 AM</p>
+                                </div>
+                            </div>
+                            <div class="event-item">
+                                <div class="event-date">
+                                    <span class="day">02</span>
+                                    <span class="month">Jul</span>
+                                </div>
+                                <div class="event-info">
+                                    <h4>Parent-Teacher Meeting</h4>
+                                    <p>All Classrooms • 09:00 AM</p>
+                                </div>
+                            </div>
+                            <div class="event-item">
+                                <div class="event-date">
+                                    <span class="day">15</span>
+                                    <span class="month">Jul</span>
+                                </div>
+                                <div class="event-info">
+                                    <h4>Annual Sports Day</h4>
+                                    <p>School Ground • 08:00 AM</p>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="btn-secondary full-width">Add New Event</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
